@@ -1,7 +1,20 @@
-/.env
+# Dependencies
+node_modules/
+
+# Environment variables & secrets (keep .env.example)
 .env
-.env/
+.env.*
+!.env.example
 
+# Logs & runtime artifacts
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
 
-sallyabbaci_db_user
-fabf0OwBhD0u70tJ
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
